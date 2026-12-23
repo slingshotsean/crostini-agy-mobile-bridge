@@ -12,6 +12,6 @@ cd crostini-agy-mobile-bridge && ./install.sh && source ~/.bashrc
 - [Multi-User Isolation Setup Guide (Chromebook / Crostini + Termius + Tailscale)](./docs/MULTI_USER_ISOLATION_GUIDE.md) — Separate `agy` billing, GCP projects, and customer/vendor data per company using dedicated Linux users.
 
 ## Authorship, IP & Commercial Distribution
-- **Original Author & Upstream IP Owner:** Sean Grant (t/a Slingshot) ([@slingshotsean](https://github.com/slingshotsean))
+- **Original Author & Upstream IP Owner:** Sean Grant ([@slingshotsean](https://github.com/slingshotsean))
 - **Official Commercial Reseller & Enterprise Support:** SA Rechargeable (Pty) Ltd ([@rechargeables](https://github.com/rechargeables))
 - **License:** [MIT License](./LICENSE)
